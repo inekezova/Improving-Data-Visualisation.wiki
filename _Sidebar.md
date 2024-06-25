@@ -1,4 +1,4 @@
-[Introduction](Introduction)
+[Home](Home)
 
 [About the company](About the company)
 
