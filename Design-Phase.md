@@ -4,7 +4,8 @@
 
 In the Design Phase, I created a FigJam board to explore various ideas and concepts. Understanding how different departments communicate and share data is crucial for optimising business processes and decision-making. Initially, I concentrated on the core departments of marketing, sales, finance, and service. This board served as an inspiration and brainstorming hub, containing key metrics, formulas, and visualisations relevant to each department. 
 
-![Screenshot_2024-06-13_at_13.16.52](uploads/28b4de27bbb18eb324a767828e3b8544/Screenshot_2024-06-13_at_13.16.52.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/be17bd04-88bf-49a1-9997-6ba863a90e41)
+
 
 Here's a summary of the insights gathered:
 
@@ -13,53 +14,57 @@ Here's a summary of the insights gathered:
 - Explored metrics such as impressions, average session duration, conversions, and bounce rate. 
 Key visualisation ideas included charts for website traffic, social media engagement, email marketing performance, and advertising campaign results.
 
-![Improving_Data_Visualisation](uploads/5b8eeec9d89cfc8370ccb3263e7c18ce/Improving_Data_Visualisation.png)
-![1](uploads/5f0fb4b150597aac4844acf6393c1f24/1.png)
-![2](uploads/e724ac9e0c1a00455362084d2dded587/2.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/38e507c0-0c68-491a-a67a-b6154d5aad7b)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/5eaad945-83c7-4ea9-ba02-2fd7ac21d2c7)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/05d229f0-6f67-4de9-ab7f-b38ef528c25b)
+
 
 ### Sales: 
 
 - Investigated metrics like revenue, growth rate, conversion rate, orders per month, and lead data. Visualisations focused on sales pipeline metrics, customer data analysis, and forecasting techniques.
 
-![sales](uploads/21c870c52573d00946184bafb6bdb6bc/sales.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/804f3f0d-f1ae-448d-8802-c55ef21786e6)
 
 ### Service: 
 
 - Explored metrics such as SLA compliance rate, customer satisfaction score (CSAT), and tickets opened and closed. Visualisations included charts for tracking service level agreements, customer feedback sentiment analysis, and support ticket management.
 
-![service](uploads/8f89be6e5f0b39c8d2c1ad067465f4ec/service.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/9c9ce3ff-fc94-4be4-bc2e-3ef48189f234)
+
 
 ### Finance:
 
 - Examined metrics like profit margin, cash flow, current ratio, and return on investment (ROI). Visualisations included financial performance indicators, budget allocations, and production data analysis.
 
-![finance](uploads/204555ad57a4dd793fd7af6997c48dca/finance.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/6f7a42e8-062c-4698-bc81-f5f733119f94)
 
 ## Departments Flowchart Concept
 
 - After gathering these insights, I crafted an ideation design based on the connections between departments within a company. This involved creating a basic flowchart illustrating the relationships between key performance indicators (KPIs) of different departments. 
 
-![1_flowchart](uploads/ee04fa4ff69d540bcf220cd57618fccc/1_flowchart.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/770e3b4e-5121-47ad-a34c-277f01305bcc)
 
-- With feedback from mentors, I refined the flowchart (Figure 1) and incorporated a real-life case from the company *"Bouwend Nederland", a client of Tada Solutions. I gathered the needed information form a visualisation of Bouwend's departments provided by my mentor. (Figure 2).
+- With feedback from mentors, I refined the flowchart (Figure 1) and incorporated a real-life case from the company 
+
+> "Bouwend Nederland", a client of Tada Solutions. I gathered the needed information form a visualisation of Bouwend's departments provided by my mentor. (Figure 2).
 
 *Bouwend Nederland is the principal association representing over 4300 construction and infrastructure companies in the Netherlands. It advocates for industry interests while promoting innovation and sustainability. It offers a range of support services and diverse training programs aimed at enhancing skills across the sector. These include technical training for trades, certifications, courses on sustainability and legal compliance, and professional development. Additionally, training sessions double as networking opportunities, fostering collaboration and knowledge sharing among industry professionals to advance growth and efficiency in the construction sector.
 
-![Flowchart_Bouwend](uploads/46f1d0e1e02fe1071e624dfbaa09bba7/Flowchart_Bouwend.png) (Figure 1)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/7faf03f8-94e1-4a6a-9558-d810787ea9ce) (Figure 1)
 
-![tada](uploads/943e3952f5ed3c4834552856a634b0fd/tada.png) (Figure2)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/c28c5a5d-32cf-4df0-b560-6d5750ac4ca0) (Figure2)
 
 ## Sketches
 
 Moving forward, I visualised my ideas through sketches and presented them during weekly meetings with my mentors. They validated the concept and encouraged me to continue refining it.
 
-![Untitled_Artwork](uploads/f3e8f7b2ba065e618984c7c0f0dba50d/Untitled_Artwork.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/6d447f51-3666-4716-a425-0daaedbed452)
 
 ## Wireframe
 
 Subsequently, I translated the sketches into wireframe using Figma, adding animations to enhance the visual representation.
 
-![ScreenRecording2024-06-13at14.24.52-ezgif.com-video-to-gif-converter](uploads/1e038a14362744c152779a7d60f6e4c2/ScreenRecording2024-06-13at14.24.52-ezgif.com-video-to-gif-converter.gif)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/a9595c5e-ac6c-4e5a-acf2-4f0e824bba13)
 
 ## Prioritising Features
 
