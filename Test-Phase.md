@@ -18,10 +18,10 @@ The A/B testing was conducted to evaluate two variants of the product prototype:
 
 Variant A: 
 
-<img src="uploads/d2e7eeaebb62978d09be3c076e0e4762/image.png" width="750" height="auto">
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/92385961-f98c-4f19-b01b-ba904c67ab74)
 
 Variant B:
-![image](uploads/44aad4b7c32eb936472d1a8939c9e12c/image.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/c8405139-38c5-42f5-a9b4-50ba8851df26)
 
 Key Findings:
 
@@ -48,7 +48,7 @@ Data Presentation Style:
 Overview:
 While preferences varied among participants, a hybrid approach combining the structured layout of Variant A with the visual elements of Variant B emerges as a potential solution to cater to diverse user preferences. This approach would aim to provide both detailed tabular data and intuitive visual representations, enhancing overall usability and user satisfaction.
 
-[Full AB Testing](uploads/51bbce9adf5f1323b408d9437f75d86d/AB_TESTING.pdf)
+[Full AB Testing](https://github.com/user-attachments/files/15968729/AB_TESTING.pdf)
 
 ## Prototype Usability Testing 
 
@@ -61,7 +61,7 @@ Feedback Summary:
 - Website Traffic Metric: Additional chart might be redundant if using other analytics tools.
 - Overall Experience: Clear flow and navigation, but suggested adding a back button for easier navigation.
 
-[Prototype Testing Transcript Daniel PDF](uploads/b9adae528b28bf76203bad7062801b51/Prototype_Testing_Transcript_daniel.pdf)
+[Prototype Testing Transcript Daniel PDF](https://github.com/user-attachments/files/15968756/Prototype_Testing_Transcript_daniel.pdf)
 
 [Prototype Testing Daniel Video](https://drive.google.com/file/d/1sxbL7fCmVTlCKsHjlILPmQZxuBHjXj_2/view?usp=sharing)
 
@@ -73,7 +73,7 @@ Feedback Summary:
 - Navigation and Visualisation: Easy to understand connections between departments and metrics; found insights and projections useful.
 - Overall Experience: Clear navigation, suggested better differentiation between departments and metrics for improved clarity.
 
-[Prototype Testing Transcript Eva PDF](uploads/7c4b7ce001bd2664499b58fe0c47a29a/Eva_Prototype_Usability_Testing_Transcript.pdf)
+[Prototype Testing Transcript Eva PDF](https://github.com/user-attachments/files/15968761/Eva_Prototype_Usability_Testing_Transcript.pdf)
 
 [Prototype Testing Eva Recording](https://drive.google.com/file/d/14IwkHGs3FjC503Z09OBljkzvQUPmxOFw/view?usp=sharing)
 
@@ -85,10 +85,9 @@ Feedback Summary:
 - Navigation: Found the prototype easy to navigate and clear.
 - Suggestions for Improvement: Highlighting department names more distinctly.
 
-[Prototype Testing Transcript Stela PDF](uploads/27e4cea15c7ff7230fd124e13b3e5364/Stela_testing.pdf)
+[Prototype Testing Transcript Stela PDF](https://github.com/user-attachments/files/15968762/Stela_testing.pdf)
 
 [Prototype Testing Stela Recording](https://drive.google.com/file/d/1ucvQnJV6HhRKhfwNnxhcH3OcVMVl0Axe/view?usp=sharing)
-
 
 ## Conclusion 
 The user testing sessions provided valuable insights into the usability and functionality of the prototype. Key areas for improvement include:
@@ -106,8 +105,7 @@ These improvements aim to enhance user experience and ensure the prototype meets
 
 The design process for the Departments Overview Page began with a basic flowchart. This initial iteration aimed to visualise the relationships between various departments within the organisation. The goal was to create a high-level map that showed how departments like marketing, sales, finance, and service were interconnected. This flowchart provided a foundational understanding of the organizational structure but lacked the depth and interactivity needed for a comprehensive overview.
 
-<img src="uploads/41ac557638ae951219cea5172bbf57de/image.png" width="600" height="auto">
-
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/9f2a0c75-dee4-46e8-a288-a10d04b56505" width="600" height="auto">
 
 **Iteration 1: Adding Hover Interactions**
 
@@ -123,7 +121,7 @@ To make the overview page more engaging and easier to understand, I introduced a
 
 **Final Iteration: Comprehensive Departments Overview Page**
 
-![ScreenRecording2024-06-18at09.38.42-ezgif.com-video-to-gif-converter](uploads/40e365a1a7c996bd1bb047be1abc06c8/ScreenRecording2024-06-18at09.38.42-ezgif.com-video-to-gif-converter.gif)
+![ScreenRecording2024-06-18at09 38 42-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/5605b56a-bebc-4bd9-835e-6a2eff5f61f7)
 
 ### Iterative Design Process: Developing the Marketing Department Overview
 
@@ -135,16 +133,15 @@ The initial idea for the second page was to create a process flowchart for the m
 
 To improve upon the initial concept, I redesigned the process flowchart into a circular layout. This circular design made it easier to visualise the relationships and dependencies between processes of the Department.After a meeting with my mentor at Tada, it was suggested to include links to other departments as well. This feedback led to an enhanced version where the marketing department's processes were shown in a circle, with lines connecting to three main departments highlighting their interactions and dependencies.
 
-<img src="uploads/5979ddfae80fb2422285783f2d10191b/image.png" width="600" height="auto">
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/f272b05c-b640-45d6-a9cd-90e19ef8fc24)
 
-<img src="uploads/cd765e4f27237100ac76b0546a75e671/image.png" width="600" height="auto">
-
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/bcc95cdd-fcb4-42c0-9faf-557952a19b82)
 
 **Iteration 2: Interactive Pop-Ups**
 
 When users click over a metric, a pop-up would display the metric value, the increase or decrease based on a timestamp and also it displays and AI generated insight. This interactivity provided users with quick access to relevant data without cluttering the main view. 
 
-![ScreenRecording2024-06-18at09.48.42-ezgif.com-video-to-gif-converter](uploads/07a2d0d03fc455d7347f6072d0a1acb6/ScreenRecording2024-06-18at09.48.42-ezgif.com-video-to-gif-converter.gif)
+![ScreenRecording2024-06-18at09 48 42-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/f0bb0c88-f355-46f3-bd60-52079d24c336)
 
 ### Iterative Design Process: Developing Advanced Analytics
 
@@ -152,16 +149,14 @@ When users click over a metric, a pop-up would display the metric value, the inc
 
 The advanced analytics level initially featured tables for Project Impact Projections (PIP) and Employee Impact Projections (EIP). These tables provided detailed data on various metrics, but their static nature made it difficult for users to quickly interpret the information.
 
-<img src="uploads/0090921cab809a30d886b2babfba34ee/image.png" width="600" height="auto">
-
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/dc246db1-566d-45e2-9a02-497ff4b39cbd)
 
 **Iteration 1: Bubble Charts**
 
 
 To improve data visualisation, I replaced the tables with bubble charts based on [A/B testing results](Project Phasing/Test Phase). These charts allowed users to see PIP and EIP data at a glance, with bubble representing the effort required and the impact of the metric. This visual approach made the data more engaging and easier to understand. When users clicks on a bubble, a pop-up displayed detailed information about the metric, such as the effort required, the impact on the metric, the direction of impact, and the AI generated insight.
 
-![ScreenRecording2024-06-18at10.09.14-ezgif.com-video-to-gif-converter](uploads/2028a00dc358082f6100a59c0c2ab039/ScreenRecording2024-06-18at10.09.14-ezgif.com-video-to-gif-converter.gif)
-
+![ScreenRecording2024-06-18at10 09 14-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/d45b5839-b6d0-453d-a25a-76b9c3e599c1)
 
 **Itteration 2: Integrating Insights into Tables**
 
@@ -170,30 +165,27 @@ In the final iteration, I integrated the AI-generated insights directly into a t
 This table provided a clear and structured way to view proposals, linking each action to relevant departments and tasks, along with their status and the impact on PIP and EIP metrics. This approach combined the clarity of tables with the interactivity of charts, providing a comprehensive and user-friendly analytics experience.
 
 Before:
-<img src="uploads/d6feabad07238c5584a2a0225963e88d/image.png" width="600" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/f453ccc4-4f6a-405e-bf67-92ccfe8683e0" width="600" height="auto">
 
 After: 
-<img src="uploads/e815707fc4c253387c0ad6d497e71f14/image.png" width="600" height="auto">
-
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/5221e9f8-7ef0-4401-a0bf-c069b18ce682" width="600" height="auto">
 
 **Itteration 3: Separate Analytics Level**
 
 Initially, the metric analytics were integrated into the PIP and EIP pages. However, I decided to consolidate the metric analytics into a dedicated process analytics level within the visualisation. This separate level provided a holistic view of the entire process, making it easier for users to understand and analyse the data without switching between different sections.
 
-<img src="uploads/7daec780f772a02b287fab479f36821f/image.png" width="600" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/e7c92a05-cc5e-4d90-a77a-d53064bb5eb1" width="600" height="auto">
 
 
 ### Itteration Comparison: 
 
 Before: 
 
-<img src="uploads/51428fd81d53ef59061e27764557410d/image.png" width="600" height="auto">
-
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/188c4cf0-9fd6-4b2b-8bfa-4690d35ff19d" width="600" height="auto">
 
 After:
 
-<img src="uploads/858412115720340e4d9422889b2db023/image.png" width="600" height="auto">
-
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/fd2bb4d9-8a5f-47cc-bf5c-cf1114930f22" width="600" height="auto">
 
 ### Outcome: User-Centric and Informative Design
 Through this iterative design process, I developed a user-centric and highly informative Departments Overview Page and Marketing Department Overview. By progressively enhancing interactivity, data visualisation, and contextual insights, I created tools that effectively communicated organisational structure and performance metrics. The final designs provided stakeholders with powerful means to explore and understand complex dynamics within their organisation, supporting better decision-making and strategic planning.
