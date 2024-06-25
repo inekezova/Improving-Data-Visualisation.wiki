@@ -46,9 +46,9 @@ Key visualisation ideas included charts for website traffic, social media engage
 
 - With feedback from mentors, I refined the flowchart (Figure 1) and incorporated a real-life case from the company 
 
-> "Bouwend Nederland", a client of Tada Solutions. I gathered the needed information form a visualisation of Bouwend's departments provided by my mentor. (Figure 2).
+"Bouwend Nederland", a client of Tada Solutions. I gathered the needed information form a visualisation of Bouwend's departments provided by my mentor. (Figure 2).
 
-*Bouwend Nederland is the principal association representing over 4300 construction and infrastructure companies in the Netherlands. It advocates for industry interests while promoting innovation and sustainability. It offers a range of support services and diverse training programs aimed at enhancing skills across the sector. These include technical training for trades, certifications, courses on sustainability and legal compliance, and professional development. Additionally, training sessions double as networking opportunities, fostering collaboration and knowledge sharing among industry professionals to advance growth and efficiency in the construction sector.
+> Bouwend Nederland is the principal association representing over 4300 construction and infrastructure companies in the Netherlands. It advocates for industry interests while promoting innovation and sustainability. It offers a range of support services and diverse training programs aimed at enhancing skills across the sector. These include technical training for trades, certifications, courses on sustainability and legal compliance, and professional development. Additionally, training sessions double as networking opportunities, fostering collaboration and knowledge sharing among industry professionals to advance growth and efficiency in the construction sector.
 
 ![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/7faf03f8-94e1-4a6a-9558-d810787ea9ce) (Figure 1)
 
