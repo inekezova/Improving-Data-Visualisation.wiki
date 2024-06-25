@@ -80,40 +80,44 @@ The methodology employed in this project was designed to address specific resear
 **Research Question:** What are the current data visualisation techniques and tools used by the company?
 - Field Research: Reviewed key stakeholders within the company to gain insights into current data visualisation techniques and tools in use. During meetings, I engaged in discussions and received explanations.
 - Field Research: Reviewed documentation and specific PowerBI dashboards provided by the company, particularly for marketing purposes, to supplement findings from discussions with key stakeholders. 
-(In [Initial Background Research PDF](uploads/3b01fe36489fed2e8854fa3247b5cfec/Initial_Background_Research.pdf))
+(In [Initial Background Research PDF](https://github.com/user-attachments/files/15968246/Initial.Background.Research.pdf))
 
 
 2.Specific Needs and Preferences of Clients:
 
 **Research Question:** What are the specific needs and preferences of clients regarding data visualization for decision-making?
-- Library Research: Researched the specific needs and preferences of users regarding data visualisation by examining articles and online resources. This qualitative analysis provided insights into the factors that make data visualisation more appealing and effective for clients. (In [User Research PDF](uploads/79a12930c1d80a1066ffad5d3a4ffb3b/User_research_on_data_visualisation_and_decision-making_.pdf))
+- Library Research: Researched the specific needs and preferences of users regarding data visualisation by examining articles and online resources. This qualitative analysis provided insights into the factors that make data visualisation more appealing and effective for clients. (In [User Research PDF](https://github.com/user-attachments/files/15968250/User.research.on.data.visualisation.and.decision-making.pdf))
 
 
 3.Capabilities and Limitations of AI Forecasting Techniques:
 
 **Research Question:** What are the capabilities and limitations of AI forecasting techniques relevant to the company's data?
-- Library Research: Conducted a thorough literature review to understand the capabilities and limitations of AI forecasting techniques relevant to the company's data. (In [Initial Background Research PDF](uploads/3b01fe36489fed2e8854fa3247b5cfec/Initial_Background_Research.pdf))
+- Library Research: Conducted a thorough literature review to understand the capabilities and limitations of AI forecasting techniques relevant to the company's data. (In [Initial Background Research PDF](https://github.com/user-attachments/files/15968246/Initial.Background.Research.pdf))
+
 - Field Research: Consulted with AI and data science experts to gain further insights into the applicability of AI forecasting to the company's data.
 
 
 4.Integration of AI Forecasting into Data Visualization Systems:
 
 **Research Question:** How can AI forecasting be integrated into existing data visualisation systems effectively?
-- Laboratory Activities: Developed prototypes showcasing potential integrations of AI forecasting into existing data visualisation dashboards. (In [Final Prototype Figma](Final Prototype))
-- Laboratory Activities: Conducted testing and iterative refinement of prototypes to identify effective integration strategies. (In [User Testing Report PDF](uploads/c5cf89c1f41dbad59a48801f01406ca1/User_Testing_Report.pdf))
+- Laboratory Activities: Developed prototypes showcasing potential integrations of AI forecasting into existing data visualisation dashboards. (In [Final Prototype Figma](Final-Prototype))
+- Laboratory Activities: Conducted testing and iterative refinement of prototypes to identify effective integration strategies. (In [User Testing Report PDF](https://github.com/user-attachments/files/15968260/User.Testing.Report.pdf))
 
 
 5.Impact of Different Data Visualisation Techniques on Client Understanding:
 
 **Research Question:** How do different data visualisation techniques impact clients' understanding and interpretation of data?
-- Field Research: Conducted user testing to measure users' understanding and interpretation of data presented using different visualisation techniques. (In [User Testing Report PDF](uploads/c5cf89c1f41dbad59a48801f01406ca1/User_Testing_Report.pdf))
+- Field Research: Conducted user testing to measure users' understanding and interpretation of data presented using different visualisation techniques. (In [User Testing Report PDF](https://github.com/user-attachments/files/15968260/User.Testing.Report.pdf))
 
-- Laboratory Activities: Performed comparative analysis of various visualisation techniques to assess their impact on client comprehension. (In [User Testing Report PDF](uploads/c5cf89c1f41dbad59a48801f01406ca1/User_Testing_Report.pdf)))
+- Laboratory Activities: Performed comparative analysis of various visualisation techniques to assess their impact on client comprehension. (In [User Testing Report PDF](https://github.com/user-attachments/files/15968260/User.Testing.Report.pdf))
+
 
 6.Potential Risks or Drawbacks of Implementing New Techniques:
 
 **Research Question:** What are the potential risks or drawbacks associated with implementing new data visualization techniques?
-- Library Research: Conducted a comprehensive literature review to identify potential risks and drawbacks associated with implementing new data visualisation techniques.(In [Risk Assessment PDF](uploads/629a61a7a424fb628bbf2bf7cfb40684/Risk_Assesment.pdf))
-- Stepping Stone Analysis: Performed risk analysis to assess the potential impact of implementing new techniques, providing insights for risk mitigation strategies. (In [Risk Assessment PDF](uploads/629a61a7a424fb628bbf2bf7cfb40684/Risk_Assesment.pdf))
+- Library Research: Conducted a comprehensive literature review to identify potential risks and drawbacks associated with implementing new data visualisation techniques.(In [Risk Assessment PDF](https://github.com/user-attachments/files/15968295/Risk.Assesment.pdf))
+- Stepping Stone Analysis: Performed risk analysis to assess the potential impact of implementing new techniques, providing insights for risk mitigation strategies. (In [Risk Assessment PDF](https://github.com/user-attachments/files/15968295/Risk.Assesment.pdf))
+
+
 
 This methodological approach ensured that each research question was systematically addressed, contributing to a comprehensive understanding of data visualisation practices and techniques within the company context.
