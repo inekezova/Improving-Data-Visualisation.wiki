@@ -29,7 +29,7 @@ Main points discussed:
 
 - Furthermore, Jos discussed the metrics and key performance indicators (KPIs) used to evaluate the success of marketing efforts, highlighting the significance of tracking metrics across the customer journey. He also addressed common challenges faced by marketing departments, particularly regarding data management and conversion optimisation.
 
-[Full Interview Transctript](uploads/6bdb2ec1aa2bb6a6035bd1387b990aa6/Marketing_Department_Processes___Interview_Transcript.pdf)
+[Full Interview Transctript](https://github.com/user-attachments/files/15968607/Marketing.Department.Processes.Interview.Transcript.pdf)
 
 Overall, the interview with Jos Cup from Tada provided valuable insights that informed the development of the app/web portal, especially concerning the down-drilling into the marketing department processes. By leveraging this understanding, I was able to design features and functionalities that cater to the specific needs and challenges of marketing professionals within organisations.
 
