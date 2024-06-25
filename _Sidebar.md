@@ -1,6 +1,6 @@
-[Home](Home)
+### [Home](Home)
 
-[About the company](About-the-company)
+- [About the company](About-the-company)
 
 [Assignment Overview](Assignment-Overview)
 
