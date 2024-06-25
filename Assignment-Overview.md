@@ -1,4 +1,5 @@
-![Brown_Simple_Fashion_Banner_Landscape__4_](uploads/c8c9fd8666759165463c0cc2ad81a1ec/Brown_Simple_Fashion_Banner_Landscape__4_.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/619e12f7-976f-49e0-843d-99056f0d50e6)
+
 
 ## Assignment Overview
 
@@ -59,7 +60,8 @@ The chart below presents a breakdown of the project's deliverables into end prod
 
 The deliverables outlined below are customised to meet the specific requirements of both the company and the project. Additionally, Fontys ICT, represented by the assessors, receives an organised portfolio containing the same products, each thoroughly described.
 
-![Screenshot_2024-02-23_at_17.00.26](uploads/51c2539b3c1741388624a84c54a73634/Screenshot_2024-02-23_at_17.00.26.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/bd3db90a-6294-462f-aedc-7edbc3d7fcb2)
+
 
 ## Approach
 
@@ -67,7 +69,7 @@ In this project, the Waterfall methodology is adopted to ensure a sequential pro
 
 Additionally, integration of the DOT Framework and CMD methods enhances project management and execution efficiency. These methodologies provide a structured framework for efficient collaboration and project progression, enhancing overall effectiveness.
 
-![Screenshot_2024-06-12_at_15.01.32](uploads/3940805a7e34cb90405bb4b289d6e6a5/Screenshot_2024-06-12_at_15.01.32.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/fb269a27-9e23-468c-a24a-2d945f8a6f00)
 
 ## Methodology
 
