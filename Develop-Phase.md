@@ -15,8 +15,7 @@ data visualisation:
 ## User Journey Flow
 During the Develop phase, I consulted with Thijn, the senior UX/UI designer from Bankai. Thijn suggested creating a user flow to outline how users would navigate through the product. This step was crucial for establishing a clear and efficient user experience. Following Thijn's advice, I developed the main user flow, ensuring a logical progression through the product.
 
-![Dashboard_Wireframes](uploads/89eabd0b5380a6a32c63c1eecec8227c/Dashboard_Wireframes.jpg)
-
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/6c2447d9-9a82-4000-b9fe-e7cfc847c9c6)
 
 ## Understanding Marketing & Communication department processes/ Interview with Jos Cup
 
@@ -37,18 +36,18 @@ Overall, the interview with Jos Cup from Tada provided valuable insights that in
 ## Style Guide
 Next, I focused on establishing a cohesive visual identity for the product. I began by crafting a color palette and style guide that not only appealed aesthetically but also prioritised accessibility. It was important to choose colors that were visually appealing and suitable for users with impaired vision, especially considering the nature of dashboards.
 
-![image](uploads/8313d0f593a9238f0fb4128e2c9471dd/image.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/e4fd98be-29ba-4774-ba48-012c911a8f90)
 
 To ensure accessibility, especially for users with color vision deficiencies, I carefully selected colors for my dashboard that provide good contrast and are easily distinguishable. I tested these colors using the [Color Blindness Simulator](https://www.color-blindness.com/coblis-color-blindness-simulator/), which allowed me to see how my design would appear to users with different types of color blindness. This process helped me choose a color scheme that is inclusive and effective for all users, ensuring that important information remains clear and readable regardless of visual impairments.
 
 <details><summary>Color check results</summary>
 
-<img src="uploads/7d2a6fd88ffddf08f52f2827d558e2e9/image.png" width="300" height="auto">
-<img src="uploads/41955d5e6106836dddf61e7da64eeb44/image.png" width="300" height="auto">
-<img src="uploads/4fae19ba072d980ebdb32fe980fa0dfd/image.png" width="300" height="auto">
-<img src="uploads/c54e3699c6ec75bb4af376e81ebace63/image.png" width="300" height="auto">
-<img src="uploads/597ac58b390744801e608fe7230d0e34/image.png" width="300" height="auto">
-<img src="uploads/2eb0c6feaa1aee6ede865a134bed48a1/image.png" width="300" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/58d5be32-868b-4a01-bb70-5287df2207e8" width="300" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/adec524a-314d-404c-bfa4-d1d66c9a3048)" width="300" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/9018a048-6749-40e2-aacd-15cc9e3eea6c" width="300" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/490f4979-27fd-475e-a28a-d47bb6c88e97" width="300" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/ebf99bc7-6fe7-4a58-8b13-bbc2d7b4665b" width="300" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/e35c30d8-bfae-4be5-afd6-31acfbdafa86" width="300" height="auto">
 
 </details>
 
@@ -56,15 +55,14 @@ To ensure accessibility, especially for users with color vision deficiencies, I 
 ## Branding 
 Considering branding, I made the decision to establish a proper name and logo for the product. Additionally, I included a login page as the product is intended for employees within a company. These branding elements added professionalism and identity to the product, reinforcing its purpose and significance within the organisational context.
 
-<img src="uploads/f421b1fd721f84b59cc285cf52b64a4b/Green_Minimalist_Aesthetic_Fashion_Studio_Style_Guide_Brand_Board.png" width="300" height="auto">
-<img src="uploads/f8ceda3661cb95eb5600767e7017eec5/image.png" width="600" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/da4e9a0f-ee1f-4503-8d89-9bcffcb43313" width="300" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/9be05b3b-64f8-4547-b433-352013c1944c" width="600" height="auto">
 
 
 ## Onboarding
 In terms of design choices, my design mentor Wietse from Bankai expressed appreciation for the UI design I have shown. Building on this positive feedback, I decided to incorporate an onboarding process to guide users and clarify the purpose of the product. This addition aimed to improve user's understanding, particularly for new users.
 
-![onboarding-ezgif.com-video-to-gif-converter](uploads/6fd738d34c4d69b7a289d8f388041bbe/onboarding-ezgif.com-video-to-gif-converter.gif)
-
+![onboarding-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/c1df1b93-e66f-48b7-bc52-6b070dd3465d)
 
 ## Design Challanges
 
