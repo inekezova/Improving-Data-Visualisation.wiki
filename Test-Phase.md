@@ -165,9 +165,11 @@ In the final iteration, I integrated the AI-generated insights directly into a t
 This table provided a clear and structured way to view proposals, linking each action to relevant departments and tasks, along with their status and the impact on PIP and EIP metrics. This approach combined the clarity of tables with the interactivity of charts, providing a comprehensive and user-friendly analytics experience.
 
 Before:
+
 <img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/f453ccc4-4f6a-405e-bf67-92ccfe8683e0" width="600" height="auto">
 
 After: 
+
 <img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/5221e9f8-7ef0-4401-a0bf-c069b18ce682" width="600" height="auto">
 
 **Itteration 3: Separate Analytics Level**
