@@ -14,14 +14,14 @@ Key Features:
 - The page includes clear fields for username and password input, along with a "Login" button.
 Options for "Forgot Password" and "Remember Me" provide convenience for users.
 
-![ScreenRecording2024-06-18at11.02.22-ezgif.com-video-to-gif-converter](uploads/464c57defbcc2e9e973a4e98168acd32/ScreenRecording2024-06-18at11.02.22-ezgif.com-video-to-gif-converter.gif)
+![ScreenRecording2024-06-18at11 02 22-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/aad3f170-dffd-4fdd-aaf4-130a214d4df5)
 
 ## Page 0.1: Onboarding Page
 
 Objective:
 The Onboarding Page introduces new users to the system, guiding them through the key features and functionalities to ensure a smooth start. A guided tour walks new users through the main sections of the system, highlighting important features. It ensures that new users are comfortable and familiar with the system's features, enhancing user adoption and satisfaction from the start.
 
-![onboarding-ezgif.com-video-to-gif-converter](uploads/6fd738d34c4d69b7a289d8f388041bbe/onboarding-ezgif.com-video-to-gif-converter.gif)
+![onboarding-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/aca6bff0-81b8-4dc9-b2d6-764c657b0990)
 
 ## Page 1: Department Overview
 
@@ -36,7 +36,7 @@ Connections to other departments, highlighting direct relationships.
 - Key Performance Indicators (KPIs) specific to each department, showcasing the top four dependencies.
 This interactivity allows stakeholders to quickly grasp how departments are interconnected and understand the critical metrics influencing each department's performance.
 
-![ScreenRecording2024-06-18at09.38.42-ezgif.com-video-to-gif-converter](uploads/3bbbdf1be90a80474e259a772bdde736/ScreenRecording2024-06-18at09.38.42-ezgif.com-video-to-gif-converter.gif)
+![ScreenRecording2024-06-18at09 38 42-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/cb2e5828-43f4-4291-a91f-8456000d1e1f)
 
 ## Page 2: Department Processes
 
@@ -48,7 +48,7 @@ Key Features:
 - Each process within the selected department is accompanied by specific Key Performance Indicators (KPIs).
 KPIs provide measurable insights into the efficiency, effectiveness, and alignment of each process with departmental and company-wide goals. Users can interact with KPIs to access detailed insights. For example, clicking on a metric displays a pop-up with relevant details such as Website Traffic, Impressions (8,635, +10% from last month), and AI generated insights attributed to improved SEO and targeted campaigns.
 
-![ScreenRecording2024-06-18at09.48.42-ezgif.com-video-to-gif-converter](uploads/f8983d84f7085e59cab7013488481a66/ScreenRecording2024-06-18at09.48.42-ezgif.com-video-to-gif-converter.gif)
+![ScreenRecording2024-06-18at09 48 42-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/9d6ac4aa-96f4-4861-857e-44f8c85a6c34)
 
 ## Page 3: Process Analytics Dashboard
 
@@ -59,7 +59,7 @@ Key Features:
 
 - Graphical Representation: The dashboard includes graphs, charts, and visualisations that track metrics over time for the chosen process.
 
-<img src="uploads/7daec780f772a02b287fab479f36821f/image.png" width="600" height="auto">
+<img src="https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/997af9d5-7d03-496e-9386-5e254a9aa66c" width="600" height="auto">
 
 ## Page 4: Advanced Analytics
 
@@ -77,4 +77,5 @@ The data for both PIP and EIP metrics are could be gathered from internal system
 
 - The "All Proposals" table: summarises proposed projects, detailing their objectives, impact on performance and employee metrics, responsible departments, specific tasks, and current status. This concise overview enables stakeholders to prioritize initiatives aligned with strategic goals, allocate resources effectively, and monitor project progress efficiently.
 
-![ScreenRecording2024-06-18at10.09.14-ezgif.com-video-to-gif-converter](uploads/93f6f66cababfd48f16c3d1d36830bbc/ScreenRecording2024-06-18at10.09.14-ezgif.com-video-to-gif-converter.gif)
+![ScreenRecording2024-06-18at10 09 14-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/4d72b124-ea7a-46fb-9cc5-829ae0ce1b92)
+
