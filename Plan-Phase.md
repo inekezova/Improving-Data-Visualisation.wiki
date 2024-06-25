@@ -5,8 +5,7 @@ During the plan phase, I began by organising my project. I created a Gantt chart
 ![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/3fc740e5-2540-442d-bb16-1c7dd0232f5a)
 ![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/b053706a-7a87-4ca3-87b2-185100478b7f)
 
-
-Following this, I conducted [Initial Background Research PDF](uploads/8c7e2da5b09603127ff98d81c2138017/Initial_Background_Research.pdf) focusing on data visualisation trends, AI forecasting techniques, and dashboard design principles. Through this process, I gathered crucial insights:
+Following this, I conducted [Initial Background Research PDF](https://github.com/user-attachments/files/15968334/Initial.Background.Research.pdf) focusing on data visualisation trends, AI forecasting techniques, and dashboard design principles. Through this process, I gathered crucial insights:
 - Identified emerging trends such as animated and interactive visualisations, highlighting the importance of engaging user experiences.
 - Explored the integration of AI in forecasting, recognizing its potential to enhance predictive accuracy and efficiency.
 - Examined user-centric design principles, emphasising the importance of intuitive navigation and clear data presentation.
