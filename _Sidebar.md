@@ -1,12 +1,12 @@
 [Home](Home)
 
-[About the company](About the company)
+[About the company](About-the-company)
 
 [Assignment Overview](Assignment-Overview)
 
-[Project Phasing](Project Phasing)
+[Project Phasing](Project-Phasing)
 
-- [Plan Phase](Plan Phase)
+- [Plan Phase](Plan-Phase)
 - [Research Phase](Research Phase)
 - [Design Phase](Design Phase)
 - [Develop Phase](Develop Phase)
