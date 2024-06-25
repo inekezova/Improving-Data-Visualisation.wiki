@@ -5,7 +5,7 @@ In this chapter, I will explore the research phase of my project. This involves 
 ## Primary Research 
 I gathered insights into specific requirements and preferences. This involved exploring user behaviours, pain points, and motivations related to data visualisation and decision-making.
 
-(In [User Research PDF](uploads/79a12930c1d80a1066ffad5d3a4ffb3b/User_research_on_data_visualisation_and_decision-making_.pdf))
+(In [User Research PDF](https://github.com/user-attachments/files/15968346/User.research.on.data.visualisation.and.decision-making.pdf))
 
 ### Insights Gathered:
 
