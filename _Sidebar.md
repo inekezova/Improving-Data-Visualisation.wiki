@@ -13,6 +13,8 @@
 - [Test Phase](Test-Phase)
 - [Evaluate Phase](Evaluate-Phase)
 
+### [Final Prototype](Final-Prototype)
+
 ### [Learning Outcomes](Learning-Outcomes)
 
 ### [Self-Reflection](Self-Reflection)
