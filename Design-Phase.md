@@ -64,7 +64,7 @@ Moving forward, I visualised my ideas through sketches and presented them during
 
 Subsequently, I translated the sketches into wireframe using Figma, adding animations to enhance the visual representation.
 
-![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/a9595c5e-ac6c-4e5a-acf2-4f0e824bba13)
+![ScreenRecording2024-06-13at14 24 52-ezgif com-video-to-gif-converter](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/34092704-498c-47c4-b0c3-293e4cc3913d)
 
 ## Prioritising Features
 
