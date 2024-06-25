@@ -1,0 +1,11 @@
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/0509a1d7-6bb6-4f5d-b0c6-7cc5f72313c6)
+
+- In conclusion, the internship project focused on improving data visualisation techniques within the context of organisational processes, aiming to enhance decision-making processes and operational efficiency. Through the collaborative efforts of Tada Solutions and Bankai, a comprehensive web portal concept was developed, featuring multi-level interactive visualisations tailored to meet the specific needs of departments within organisations.
+
+- The project followed a structured approach, beginning with thorough planning and research phases to identify key requirements and objectives. By adopting methodologies such as the Waterfall model, DOT Framework, and CMD methods, the project progressed through distinct phases with clear goals and milestones. I used Notion for project/tasks organisation and Teams for project status update for my stakeholders at Tada. I also uploaded regurarly the progress updates at Canvas portal. 
+
+- Despite encountering challenges such as time constraints and the need for iterative refinement, the project successfully delivered on its objectives, providing a valuable asset for organisations seeking to leverage data for informed decision-making.
+
+- Looking ahead, there are opportunities for further refinement and enhancement of the data visualisation solution, including the reintroduction of dropped features and implementation of responsive design for improved accessibility across devices. By continuing to prioritise user needs and technological advancements, the project lays a foundation for ongoing innovation and growth in the field of data analytics and visualisation.
+
+- Overall, the internship experience has been enriching, providing valuable insights into real-world application of theoretical knowledge and fostering professional growth. I am grateful for the guidance and support of mentors, colleagues, and stakeholders throughout the project journey, and I look forward to applying the skills and lessons learned in future endeavor.
