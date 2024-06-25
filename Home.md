@@ -1,4 +1,5 @@
-![Brown_Simple_Fashion_Banner_Landscape__2_](uploads/755d7dc00d444cf4aa1f3a32e4c9e74a/Brown_Simple_Fashion_Banner_Landscape__2_.png)
+![image](https://github.com/inekezova/Improving-Data-Visualisation/assets/173777463/64fd3103-c1f5-47e8-a434-cdaad9f014a6)
+
 
 ## Introduction
 My name is Ivayla Nekezova, and I am excited to share with you the the professional knowledge and skills that I have acquired throughout my fifth semester internship in Tada Solutions.
