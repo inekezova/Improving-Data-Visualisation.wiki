@@ -7,4 +7,4 @@ As a Media Design student, I have developed a passion for technology and design,
 
 Thank you for taking the time to review my work, and I look forward to your feedback.
 
-> [Portfolio PDF](uploads/837e6bbe0e9832399815407a22a94326/Ivayla__Nekezova_Portfolio_Report_.pdf)
+> [Portfolio PDF](https://github.com/user-attachments/files/15967626/Ivayla_.Nekezova_Portfolio_Report.pdf)
