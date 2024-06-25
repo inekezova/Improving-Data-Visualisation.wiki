@@ -10,4 +10,4 @@ enhance user engagement.
 - added date filter based on Wietse's feedback during our last meetings.
 - finalised [🔗Final Prototype](Final-Prototype)
 
-Repeated user testing iteratively with my colleagues, incorporating the feedback to refine the product’s overall user experience. Continuously validated design decisions to align with user needs and expectations. Finalised the project and did a [Self-Reflection](Self Reflection).
+Repeated user testing iteratively with my colleagues, incorporating the feedback to refine the product’s overall user experience. Continuously validated design decisions to align with user needs and expectations. Finalised the project and did a [Self-Reflection](Self-Reflection).
